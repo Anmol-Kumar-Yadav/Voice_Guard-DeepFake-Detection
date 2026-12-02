@@ -1,4 +1,4 @@
-# Deepfake Voice Detection System
+# Voice Guard Deepfake Detection System
 
 A robust machine learning system for detecting AI-generated voice impersonation and deepfake audio in real-time call scenarios.
 
